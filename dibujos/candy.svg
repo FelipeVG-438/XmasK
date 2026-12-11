@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 4 102 134">
+<!-- colita feliz -->
+  <path d="M27 112 Q14 103 18 92 Q27 92 31 106Z" fill="#7D8791" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- cuerpo sentado con suéter rojo navideño -->
+  <path d="M32 76 C22 96 24 122 39 128 L71 128 C86 122 88 96 78 76Z" fill="#D2504B" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- cuello tejido del suéter -->
+  <path d="M33 76 Q55 88 77 76 L79 84 Q55 96 31 84Z" fill="#B23B37" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- tejido navideño en el pecho -->
+  <path d="M31 99 L38 93 L46 99 L55 93 L64 99 L72 93 L79 99" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 111 Q55 117 82 111" fill="none" stroke="#FFF3CF" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 7"/>
+  <!-- borde inferior tejido del suéter -->
+  <path d="M31 119 Q55 125 79 119 L77 127 Q55 132 33 127Z" fill="#B23B37" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- patitas delanteras peluditas saliendo del suéter -->
+  <path d="M39 109 L36 129 Q43 135 50 129 L49 109" fill="#DDE4EA" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M61 109 L60 129 Q67 135 74 129 L71 109" fill="#DDE4EA" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- carita de Candy (sin moño) -->
+  <g transform="translate(0 -4)">
+  
+  <!-- orejas dobladas de schnauzer -->
+  <path d="M24 38 C12 26 14 11 26 14 L42 23 L29 44Z" fill="#6F7982" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M86 38 C98 26 96 11 84 14 L68 23 L81 44Z" fill="#6F7982" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- cabeza peludita gris -->
+  <path d="M24 44 C22 22 38 14 55 14 C72 14 88 22 86 44 C88 57 80 68 70 72 L40 72 C30 68 22 57 24 44Z" fill="#8E98A2" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- barba y bigote característicos de schnauzer -->
+  <path d="M29 53 C22 61 23 76 31 82 C36 87 42 93 48 92 C52 95 58 95 62 92 C68 93 74 87 79 82 C87 76 88 61 81 53 Q68 48 55 50 Q42 48 29 53Z" fill="#E6ECF0" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37 78 v7 M47 82 v7 M63 82 v7 M73 78 v7" fill="none" stroke="#B7C1CA" stroke-width="2" stroke-linecap="round"/>
+  <!-- ojitos -->
+  <circle cx="41" cy="45" r="4" fill="#1a1a1a"/><circle cx="42.5" cy="43.5" r="1.4" fill="#fff"/>
+  <circle cx="69" cy="45" r="4" fill="#1a1a1a"/><circle cx="70.5" cy="43.5" r="1.4" fill="#fff"/>
+  <!-- cejas tupidas gris claro -->
+  <path d="M25 36 Q38 28 52 38 Q41 44 27 42Z" fill="#E6ECF0" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M85 36 Q72 28 58 38 Q69 44 83 42Z" fill="#E6ECF0" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- nariz y sonrisa -->
+  <ellipse cx="55" cy="60" rx="7.5" ry="5.5" fill="#1a1a1a"/>
+  <ellipse cx="53" cy="58.5" rx="2.2" ry="1.2" fill="#fff" opacity=".6"/>
+  <path d="M48 69 Q55 75 62 69" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

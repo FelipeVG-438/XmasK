@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 4 120 78">
+<path d="M26 40 L36 18 L84 18 L96 40Z" fill="#F2B632" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="6" y="38" width="108" height="26" rx="9" fill="#F2B632" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M33 37 L40 22 L58 22 L58 37Z" fill="#CFE8F5" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M63 37 L63 22 L82 22 L90 37Z" fill="#CFE8F5" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="10" y="54" width="8.700" height="4" fill="#1a1a1a"/><rect x="18.7" y="50" width="8.700" height="4" fill="#1a1a1a"/><rect x="27.4" y="54" width="8.700" height="4" fill="#1a1a1a"/><rect x="36.099999999999994" y="50" width="8.700" height="4" fill="#1a1a1a"/><rect x="44.8" y="54" width="8.700" height="4" fill="#1a1a1a"/><rect x="53.5" y="50" width="8.700" height="4" fill="#1a1a1a"/><rect x="62.199999999999996" y="54" width="8.700" height="4" fill="#1a1a1a"/><rect x="70.89999999999999" y="50" width="8.700" height="4" fill="#1a1a1a"/><rect x="79.6" y="54" width="8.700" height="4" fill="#1a1a1a"/><rect x="88.3" y="50" width="8.700" height="4" fill="#1a1a1a"/><rect x="97" y="54" width="8.700" height="4" fill="#1a1a1a"/><rect x="105.69999999999999" y="50" width="8.700" height="4" fill="#1a1a1a"/>
+  <rect x="48" y="9" width="24" height="10" rx="2" fill="#fff" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="60" y="17" text-anchor="middle" font-family="Architects Daughter, Comic Sans MS, cursive" font-size="8" fill="#1a1a1a">TAXI</text>
+  <rect x="104" y="42" width="8" height="6" rx="2" fill="#FFF6B0" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="7" y="43" width="6" height="6" rx="2" fill="#D2504B" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="30" cy="66" r="11" fill="#1a1a1a"/><circle cx="30" cy="66" r="5" fill="#ddd"/>
+  <circle cx="92" cy="66" r="11" fill="#1a1a1a"/><circle cx="92" cy="66" r="5" fill="#ddd"/>
+</svg>

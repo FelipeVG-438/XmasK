@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230">
+<!-- telaraña diagonal hacia arriba-derecha -->
+  <path d="M168 44 L295 -110" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M168 44 L295 -110" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round"/>
+  <!-- pierna trasera estirada atrás -->
+  <path d="M84 122 L46 132 L40 120 L76 108Z" fill="#2B5FA3" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46 132 L18 158 Q14 166 26 164 L52 138Z" fill="#D43A3A" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38 140 l6 6 M28 150 l6 6" fill="none" stroke="#1a1a1a" stroke-width="1.3"/>
+  <!-- pierna delantera doblada en el aire -->
+  <path d="M96 124 L126 150 L114 160 L82 132Z" fill="#2B5FA3" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126 150 L96 180 Q88 186 86 174 L112 148Z" fill="#D43A3A" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M114 160 l-6 -6 M104 170 l-6 -6" fill="none" stroke="#1a1a1a" stroke-width="1.3"/>
+  <!-- brazo derecho extendido agarrando la telaraña -->
+  <path d="M124 80 L164 42 L172 52 L134 90Z" fill="#2B5FA3" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M120 82 L138 66 L146 76 L130 92Z" fill="#D43A3A" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="168" cy="45" r="9.5" fill="#D43A3A" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- torso en pose dinámica -->
+  <path d="M82 114 C90 92 106 78 128 80 L132 108 C118 124 98 130 82 114Z" fill="#2B5FA3" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M94 94 C104 82 118 79 129 82 L130 105 C118 112 104 112 94 104Z" fill="#D43A3A" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M82 114 Q98 112 108 122 L102 128 Q90 120 79 120Z" fill="#D43A3A" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- arañita en el pecho -->
+  <ellipse cx="114" cy="96" rx="3.4" ry="4.5" transform="rotate(-18 114 96)" fill="#1a1a1a"/>
+  <path d="M111 94 l-6 -2 M111 97 l-6 1 M117 94 l6 -2 M117 97 l6 1" fill="none" stroke="#1a1a1a" stroke-width="1.3" stroke-linecap="round"/>
+  <!-- brazo izquierdo hacia adelante sosteniendo la charola con el pastel -->
+  <path d="M116 106 L154 134 L146 144 L106 116Z" fill="#2B5FA3" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M148 130 Q162 128 166 138 Q160 148 144 143Z" fill="#D43A3A" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- charola plateada y pastel exacto de Karen -->
+  <ellipse cx="204" cy="138" rx="54" ry="12" fill="#E6EEF4" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="204" cy="136" rx="44" ry="8" fill="#fff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <!-- cabeza de Spider-Man -->
+  <path d="M126 42 C144 40 154 52 152 68 C150 82 139 90 128 89 C116 88 109 78 110 64 C111 50 116 43 126 42Z" fill="#D43A3A" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M132 42 L130 89 M110 66 Q131 69 152 64 M114 54 Q132 58 150 53 M133 65 L117 48 M133 65 L148 48 M133 65 L117 82 M133 65 L146 82" fill="none" stroke="#1a1a1a" stroke-width="1.2" opacity=".8"/>
+  <path d="M118 60 Q126 53 132 64 Q123 70 118 60Z" fill="#fff" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M150 58 Q143 52 137 64 Q146 69 150 58Z" fill="#fff" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- gorrito navideño al viento -->
+  <path d="M112 52 C104 34 126 20 144 36 C132 44 122 48 112 52Z" fill="#D2504B" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M114 38 C98 28 86 38 92 48" fill="none" stroke="#D2504B" stroke-width="9" stroke-linecap="round"/>
+  <path d="M114 38 C98 28 86 38 92 48" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M108 51 Q128 40 148 42 L149 49 Q129 48 110 58Z" fill="#fff" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="88" cy="48" r="6.5" fill="#fff" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- líneas de velocidad -->
+  <path d="M12 72 H46 M6 92 H34 M20 110 H44" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity=".85"/>
+  <path d="M12 72 H46 M6 92 H34" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round" opacity=".45"/>
+</svg>

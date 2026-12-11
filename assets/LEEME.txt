@@ -1,0 +1,65 @@
+NAVIDAD EN NUEVA YORK · GUÍA RÁPIDA
+===================================
+
+1. CÓMO INICIAR EL JUEGO
+------------------------
+
+Opción A — Directo en tu computadora (la más rápida):
+  Haz doble clic en el archivo "index.html" para abrirlo en Safari o Chrome.
+
+Opción B — Con servidor local (recomendado para probar en Mac y en iPhone por Wi-Fi):
+  1. Abre la app "Terminal" en tu Mac.
+  2. Escribe estos dos comandos (pulsa Enter después de cada uno):
+
+     cd /Users/skully/Projects/Development/NavidadKareeen
+     python3 -m http.server 8765
+
+  3. Abre en tu navegador:
+     http://localhost:8765
+
+  4. Para abrirlo en un iPhone (conectado al mismo Wi-Fi):
+     - En otra ventana de Terminal escribe:  ipconfig getifaddr en0
+     - Con la IP que salga (ej. 192.168.1.25), entra desde Safari en el iPhone a:
+       http://192.168.1.25:8765
+
+  5. Cuando termines, presiona Ctrl + C en la Terminal para apagar el servidor.
+
+Opción C — Mandárselo por internet (un link para su iPhone):
+  Sube la carpeta completa del proyecto a Netlify Drop (https://app.netlify.com/drop)
+  o GitHub Pages. Solo arrastras la carpeta y te da un link listo para enviarle.
+
+Atajos útiles para probar niveles sin jugar todo desde el inicio:
+  - Nivel 2 desbloqueado:  http://localhost:8765/?nivel=2
+  - Nivel 3 desbloqueado:  http://localhost:8765/?nivel=3
+
+
+2. CARPETA DE ASSETS (FOTO Y MÚSICA)
+------------------------------------
+Arrastra aquí (dentro de la carpeta assets/) tus archivos reales con estos nombres exactos:
+
+  nosotros.jpg   -> La foto que aparece en el Polaroid de la postal final
+                    (ideal vertical o cuadrada; se recorta suavemente para encajar).
+  musica.mp3     -> Música de fondo (se reproduce en loop con volumen suave).
+
+Mientras no existan:
+  - La postal final muestra una ilustración "Aquí va nuestra foto 📸".
+  - El juego usa campanitas generadas con Web Audio API en lugar de música.
+
+
+3. DÓNDE EDITAR TEXTOS, PREGUNTAS Y NOMBRES
+-------------------------------------------
+Abre el archivo "textos.js" (en la carpeta principal). Ahí están reunidos
+todos los diálogos, preguntas, opciones, nombres (CONFIG), rutas de dibujos
+(DIBUJOS) y mensajes del juego. Solo edita lo que está entre comillas, guarda
+y recarga la página.
+
+
+4. DÓNDE VER Y EDITAR TODOS LOS DIBUJOS
+---------------------------------------
+Todos los personajes, guiños, objetos, estaciones e iconos están separados
+como archivos .svg individuales en la carpeta "dibujos/".
+  - Para verlos todos juntos: abre "visor-dibujos.html" (o http://localhost:8765/visor-dibujos.html).
+  - Para editarlos: abre cualquier archivo de "dibujos/" en Figma, Illustrator,
+    Inkscape o un editor de texto, guarda con el mismo nombre y recarga el juego.
+  - Para usar un .png o .jpg tuyo en lugar de un .svg: cambia su ruta dentro de
+    window.DIBUJOS en "textos.js".

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<rect x="38" y="36" width="124" height="156" fill="#B5694B" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M44 50 H156" stroke="#8C4A33" stroke-width="1.500" opacity=".7"/><path d="M44 66 H156" stroke="#8C4A33" stroke-width="1.500" opacity=".7"/><path d="M44 82 H156" stroke="#8C4A33" stroke-width="1.500" opacity=".7"/><path d="M44 98 H156" stroke="#8C4A33" stroke-width="1.500" opacity=".7"/><path d="M44 114 H156" stroke="#8C4A33" stroke-width="1.500" opacity=".7"/><path d="M44 130 H156" stroke="#8C4A33" stroke-width="1.500" opacity=".7"/><path d="M44 146 H156" stroke="#8C4A33" stroke-width="1.500" opacity=".7"/><path d="M44 162 H156" stroke="#8C4A33" stroke-width="1.500" opacity=".7"/>
+  <rect x="32" y="30" width="136" height="14" rx="2" fill="#8C4A33" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 30 q13.600000000000001 -14 29.92 -6 q16.32 -12 35.36 -2 q19.040000000000003 -12 38.080000000000005 -1 q13.600000000000001 -8 32.64 9Z" fill="#fff" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="54" y="54" width="30" height="38" rx="14" fill="#FFE9A8"/><path d="M54 76 H84 M69 54 V92" fill="none"/>
+    <rect x="116" y="54" width="30" height="38" rx="14" fill="#FFE9A8"/><path d="M116 76 H146 M131 54 V92" fill="none"/>
+  </g>
+  <path d="M52 94 H86 M114 94 H148" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"/>
+  <rect x="52" y="96" width="96" height="14" rx="4" fill="#3F7D58" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="100" y="107.500" text-anchor="middle" font-family="Architects Daughter, Comic Sans MS, cursive" font-size="11" fill="#fff">Pastelería</text>
+  <rect x="48" y="134" width="64" height="50" fill="#FFE9A8" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="120" y="134" width="30" height="58" fill="#3F7D58" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="135" cy="150" r="6" fill="#CFE8F5" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="143" cy="165" r="2" fill="#F2B632"/>
+  <ellipse cx="80" cy="182" rx="26" ry="3" fill="#C9A06C" opacity=".0"/>
+  <path d="M58 182 V166 H78 V182 M66 166 V158 H70 V166" fill="#fff" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M86 182 V170 q10 -6 20 0 V182" fill="#F6C6D1" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="96" cy="164" r="3.500" fill="#D2504B" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 112 L54.3 112 L55.4 134 L33.9 134Z" fill="#D2504B" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/><path d="M54.3 112 L72.6 112 L73.89999999999999 134 L52.4 134Z" fill="#fff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/><path d="M72.6 112 L90.89999999999999 112 L92.39999999999999 134 L70.89999999999999 134Z" fill="#D2504B" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/><path d="M90.9 112 L109.2 112 L110.9 134 L89.4 134Z" fill="#fff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/><path d="M109.2 112 L127.5 112 L129.39999999999998 134 L107.9 134Z" fill="#D2504B" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/><path d="M127.5 112 L145.8 112 L147.9 134 L126.4 134Z" fill="#fff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/><path d="M145.8 112 L164.10000000000002 112 L166.4 134 L144.9 134Z" fill="#D2504B" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M36 134 q4.500 7 9 0 q4.500 7 9 0 q4.500 7 9 0 q4.500 7 9 0 q4.500 7 9 0 q4.500 7 9 0 q4.500 7 9 0 q4.500 7 9 0 q4.500 7 9 0 q4.500 7 9 0 q4.500 7 9 0 q4.500 7 9 0" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 192 H170" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26 194 q20 -10 40 -2 q20 -8 40 0 q20 -8 40 0 q16 -6 30 2Z" fill="#fff" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visor de dibujos · Navidad en NY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #FDF8EE;
+      --ink: #1a1a1a;
+      --red: #D2504B;
+      --green: #3F7D58;
+      --mustard: #F2B632;
+      --blue-l: #DCEBF5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 20px 16px 48px;
+      background: var(--paper); color: var(--ink);
+      font-family: 'Patrick Hand', 'Comic Sans MS', cursive;
+      font-size: 19px; line-height: 1.3;
+    }
+    h1, h2 { font-family: 'Architects Daughter', cursive; margin: 0; }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    .head {
+      background: #fff; border: 4px solid var(--ink); border-radius: 14px;
+      box-shadow: 5px 5px 0 var(--ink); padding: 16px 20px; margin-bottom: 22px;
+      display: flex; flex-wrap: wrap; align-items: center; gap: 14px; justify-content: space-between;
+    }
+    .head h1 { font-size: 1.9rem; color: var(--red); }
+    .head p { margin: 4px 0 0; opacity: .85; font-size: 1.05rem; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .btn {
+      font-family: inherit; font-size: 1.05rem; padding: 7px 14px; cursor: pointer;
+      background: var(--mustard); color: var(--ink); text-decoration: none;
+      border: 3px solid var(--ink); border-radius: 10px; box-shadow: 3px 3px 0 var(--ink);
+    }
+    .btn.light { background: #fff; }
+    .btn.green { background: var(--green); color: #fff; }
+    .btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+    .search {
+      font-family: inherit; font-size: 1.05rem; padding: 7px 12px;
+      border: 3px solid var(--ink); border-radius: 10px; background: #fff; min-width: 190px;
+    }
+    .sec-title {
+      font-size: 1.45rem; margin: 24px 0 10px; display: flex; align-items: center; gap: 8px;
+    }
+    .grid {
+      display: grid; gap: 14px;
+      grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+    }
+    .card {
+      background: #fff; border: 3.5px solid var(--ink); border-radius: 12px;
+      box-shadow: 4px 4px 0 var(--ink); overflow: hidden;
+      display: flex; flex-direction: column;
+    }
+    .stage {
+      height: 165px; padding: 14px; display: grid; place-items: center;
+      background:
+        repeating-conic-gradient(#f2eee5 0% 25%, #ffffff 0% 50%) 0 0 / 18px 18px;
+      border-bottom: 3px solid var(--ink);
+    }
+    body.dark-stage .stage {
+      background:
+        repeating-conic-gradient(#263c54 0% 25%, #2f4b68 0% 50%) 0 0 / 18px 18px;
+    }
+    .stage img { max-width: 100%; max-height: 136px; object-fit: contain; display: block; }
+    .meta { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 3px; }
+    .meta b { font-family: 'Architects Daughter', cursive; font-size: 1.1rem; }
+    .meta code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .78rem;
+      background: #f4efe3; padding: 2px 6px; border-radius: 5px; word-break: break-all;
+    }
+    .meta .row { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; font-size: .92rem; }
+    .meta a { color: var(--green); font-weight: bold; }
+    .tip {
+      margin-top: 26px; background: #FFFDF6; border: 3px dashed var(--ink);
+      border-radius: 12px; padding: 14px 18px; font-size: 1.05rem;
+    }
+    .tip code { font-family: ui-monospace, monospace; background: #f2ead7; padding: 1px 5px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="head">
+      <div>
+        <h1>Visor de dibujos</h1>
+        <p>Todos los dibujos del juego están en la carpeta <strong>dibujos/</strong>. Edita cualquiera y pulsa <strong>Recargar</strong>.</p>
+      </div>
+      <div class="controls">
+        <input id="filter" class="search" type="search" placeholder="Filtrar (ej. candy, spider...)">
+        <button id="bgBtn" class="btn light" type="button">Fondo oscuro</button>
+        <button id="reloadBtn" class="btn" type="button">Recargar dibujos</button>
+        <a class="btn green" href="index.html">Abrir juego</a>
+      </div>
+    </header>
+
+    <div id="gallery"></div>
+
+    <div class="tip">
+      <strong>Cómo editar o cambiar un dibujo:</strong><br>
+      1. Abre cualquier archivo <code>dibujos/*.svg</code> en Figma, Illustrator, Inkscape o un editor de texto y guárdalo con el mismo nombre.<br>
+      2. Si prefieres usar una imagen <code>.png</code> o <code>.jpg</code> propia, ponla en <code>dibujos/</code> (o <code>assets/</code>) y cambia su ruta en <code>textos.js</code> dentro de <code>window.DIBUJOS</code>.
+    </div>
+  </div>
+
+  <script src="textos.js"></script>
+  <script>
+    'use strict';
+    const GROUPS = [
+      { title: 'Personajes', items: [
+        ['snoopy', 'Snoopy (cuerpo completo)'],
+        ['snoopyCabeza', 'Snoopy (cabeza con gorro)'],
+        ['snoopyBufanda', 'Snoopy (memorama)'],
+        ['emilio', 'Emilio'],
+        ['candy', 'Candy (suéter rojo)'],
+        ['candyCara', 'Candy (carita memorama)']
+      ]},
+      { title: 'Guiños', items: [
+        ['spidermanColgado', 'Spider-Man colgado'],
+        ['spidermanBalanceo', 'Spider-Man balanceándose'],
+        ['velociraptor', 'Velociraptor'],
+        ['velociraptorVentana', 'Velociraptor en ventana'],
+        ['grogu', 'Grogu'],
+        ['estrellaMuerte', 'Estrella de la Muerte']
+      ]},
+      { title: 'Objetos navideños y postal', items: [
+        ['grinch', 'El Grinch'],
+        ['arbol', 'Árbol de Navidad'],
+        ['jengibre', 'Muñeco de jengibre'],
+        ['taxi', 'Taxi de Nueva York'],
+        ['cafe', 'Taza de café'],
+        ['fotoPlaceholder', 'Placeholder de foto Polaroid']
+      ]},
+      { title: 'Fachadas de las 3 estaciones', items: [
+        ['estacionPasteleria', 'Pastelería (West Village)'],
+        ['estacionRockefeller', 'Rockefeller Center'],
+        ['estacionCentralPerk', 'Central Perk']
+      ]},
+      { title: 'Iconos de la pastelería', items: [
+        ['iconoForma', 'Forma'],
+        ['iconoPisos', 'Pisos'],
+        ['iconoHorno', 'Horno'],
+        ['iconoBetun', 'Betún'],
+        ['iconoDecorar', 'Decorar'],
+        ['iconoDetalle', 'Detalle'],
+        ['iconoEntrega', 'Entrega'],
+        ['iconoReiniciar', 'Reiniciar'],
+        ['iconoEstrella', 'Estrella de progreso']
+      ]}
+    ];
+
+    let bust = '';
+    const gal = document.getElementById('gallery');
+    const filterInput = document.getElementById('filter');
+
+    function render() {
+      const q = filterInput.value.trim().toLowerCase();
+      gal.innerHTML = GROUPS.map(g => {
+        const rows = g.items.filter(([key, label]) => {
+          const path = (window.DIBUJOS && window.DIBUJOS[key]) || '';
+          return !q || key.toLowerCase().includes(q) || label.toLowerCase().includes(q) || path.toLowerCase().includes(q);
+        });
+        if (!rows.length) return '';
+        return `<section>
+          <h2 class="sec-title">${g.title} (${rows.length})</h2>
+          <div class="grid">${rows.map(([key, label]) => {
+            const path = window.DIBUJOS[key];
+            return `<article class="card">
+              <div class="stage"><img src="${path}${bust}" alt="${label}"></div>
+              <div class="meta">
+                <b>${label}</b>
+                <code>${path}</code>
+                <div class="row"><span>DIBUJOS.${key}</span><a href="${path}" target="_blank">Abrir</a></div>
+              </div>
+            </article>`;
+          }).join('')}</div>
+        </section>`;
+      }).join('');
+    }
+
+    filterInput.addEventListener('input', render);
+    document.getElementById('reloadBtn').addEventListener('click', () => {
+      bust = '?t=' + Date.now();
+      render();
+    });
+    document.getElementById('bgBtn').addEventListener('click', e => {
+      const dark = document.body.classList.toggle('dark-stage');
+      e.target.textContent = dark ? 'Fondo claro' : 'Fondo oscuro';
+    });
+    render();
+  </script>
+</body>
+</html>
